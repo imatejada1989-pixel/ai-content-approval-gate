@@ -1,0 +1,34 @@
+[
+  {
+    "draft_id": "D-001",
+    "decision": "approve",
+    "reviewer": "Sample Reviewer"
+  },
+  {
+    "draft_id": "D-002",
+    "decision": "approve",
+    "reviewer": "Sample Reviewer"
+  },
+  {
+    "draft_id": "D-004",
+    "decision": "revise",
+    "reviewer": "Sample Reviewer",
+    "note": "Add the service area to the caption."
+  }
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
