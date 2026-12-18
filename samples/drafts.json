@@ -1,0 +1,57 @@
+[
+  {
+    "draft_id": "D-001",
+    "brand_id": "sample-restaurant",
+    "platform": "instagram",
+    "caption": "Friday dinner is ready. Slow-cooked flavors, fresh ingredients, and a table waiting for you. Reserve your spot tonight.",
+    "on_screen_text": "Friday Dinner",
+    "hashtags": [
+      "#dinner",
+      "#localeats"
+    ]
+  },
+  {
+    "draft_id": "D-002",
+    "brand_id": "sample-restaurant",
+    "platform": "instagram",
+    "caption": "The best in the world! Guaranteed to change your life. Order now.",
+    "hashtags": [
+      "#food"
+    ]
+  },
+  {
+    "draft_id": "D-003",
+    "brand_id": "sample-restaurant",
+    "platform": "tiktok",
+    "caption": "New lunch special {{dish_name}} is here. Stop by today!",
+    "hashtags": [
+      "#lunch"
+    ]
+  },
+  {
+    "draft_id": "D-004",
+    "brand_id": "sample-accounting",
+    "platform": "linkedin",
+    "caption": "Tax season doesn't have to be stressful. Our team helps small businesses stay organized all year. Schedule a consultation.",
+    "hashtags": [
+      "#smallbusiness",
+      "#taxseason"
+    ]
+  },
+  {
+    "draft_id": "D-005",
+    "brand_id": "sample-accounting",
+    "platform": "facebook",
+    "caption": "Use this sneaky loophole before it's gone. Details at https://not-approved.test/offer",
+    "hashtags": []
+  },
+  {
+    "draft_id": "D-006",
+    "brand_id": "sample-restaurant",
+    "platform": "instagram",
+    "caption": "Cheap and greasy? Not here. Fresh plates made to order. Visit us this weekend.",
+    "hashtags": [
+      "#weekend"
+    ]
+  }
+]
