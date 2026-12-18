@@ -1,0 +1,79 @@
+{
+  "_note": "Fictional sample rules for demonstration only.",
+  "required_fields": [
+    "draft_id",
+    "brand_id",
+    "platform",
+    "caption"
+  ],
+  "max_caption_chars": {
+    "instagram": 2200,
+    "facebook": 2000,
+    "tiktok": 2200,
+    "linkedin": 3000
+  },
+  "max_hashtags": 8,
+  "banned_phrases": [
+    "guaranteed",
+    "cure",
+    "best in the world",
+    "#1 in the world",
+    "100% safe",
+    "miracle",
+    "limited time only!!!"
+  ],
+  "placeholder_patterns": [
+    "\\{\\{.*?\\}\\}",
+    "\\[insert.*?\\]",
+    "lorem ipsum",
+    "TODO",
+    "as an ai language model"
+  ],
+  "cta_phrases": [
+    "order",
+    "reserve",
+    "book",
+    "visit",
+    "call",
+    "stop by",
+    "try",
+    "schedule",
+    "dm us",
+    "link in bio"
+  ],
+  "allowed_link_prefixes": [
+    "https://example-restaurant.test",
+    "https://example-accounting.test"
+  ],
+  "brands": {
+    "sample-restaurant": {
+      "name": "Sample Restaurant (fictional)",
+      "avoid_words": [
+        "cheap",
+        "greasy"
+      ],
+      "require_cta": true
+    },
+    "sample-accounting": {
+      "name": "Sample Accounting (fictional)",
+      "avoid_words": [
+        "loophole",
+        "sneaky"
+      ],
+      "require_cta": true
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
